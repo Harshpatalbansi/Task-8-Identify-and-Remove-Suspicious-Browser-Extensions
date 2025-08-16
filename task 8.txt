@@ -1,0 +1,63 @@
+VPN Usage and Research Task (Windows)
+
+TOOLS USED:
+
+Operating System: Windows 10 VPN Service: Proton VPN (Free) Proton VPN
+Windows Client (Official GUI)
+
+1.  Create Account and Install Client:
+
+Created a free Proton VPN account on the official website. Downloaded
+the Windows ProtonVPN client from: https://protonvpn.com/download
+Installed the Proton VPN client by running the installer and completing
+the setup wizard.
+
+2.  Connect to VPN Server:
+
+Opened the ProtonVPN desktop application. Logged in with account
+credentials. Clicked Quick Connect to automatically connect to the
+nearest available free server.
+
+3.  Verify IP Address:
+
+Before connecting: Opened Command Prompt and ran: nslookup
+myip.opendns.com resolver1.opendns.com
+
+After connecting: Re-ran the command and confirmed the IP address had
+changed.
+
+4.  Browse Website:
+
+Opened a browser and visited: https://whatismyipaddress.com Verified the
+displayed IP was the VPN-assigned one.
+
+5.  Disconnect and Compare Speed:
+
+Disconnected VPN using the ProtonVPN app. Performed speed test before
+and after VPN connection using: https://www.speedtest.net Compared ping,
+download, and upload speeds.
+
+6.  Confirm Encrypted Tunnel:
+
+Verified VPN adapter in Windows: Opened Command Prompt → ran ipconfig
+/all Checked for ProtonVPN TAP/TUN adapter when connected. Confirmed DNS
+servers changed while VPN was active.
+
+7.  Research VPN Encryption and Privacy Features:
+
+Protocols supported: WireGuard, OpenVPN, IKEv2 Encryption: AES-256
+(OpenVPN/IKEv2), ChaCha20 (WireGuard) Security Features: Kill switch,
+DNS leak protection, strict no-logs policy
+
+SUMMARY: VPN BENEFITS AND LIMITATIONS
+
+VPN Benefits: - Masks real IP and location. - Encrypts all internet
+traffic (safe on public Wi-Fi). - Helps bypass censorship and
+geo-restrictions. - Prevents ISP from monitoring online activities. -
+Uses modern, secure encryption protocols.
+
+VPN Limitations: - Free plans: limited servers and slower speeds. - Does
+not provide complete anonymity (cookies, logins still track users). -
+Some websites block VPN connections. - Slightly reduced browsing speed
+due to encryption overhead.
+
